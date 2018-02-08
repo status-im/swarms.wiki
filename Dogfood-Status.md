@@ -10,3 +10,10 @@ Being an iPhone user means you are the most difficult to setup, you need to take
 1. Once added download latest build from https://status-im.github.io/nightly/
 1. In total failure, revert to Release build (testflight) 
 1. Notify #75-status-everyday in slack you’re participating!
+
+## Android
+Android provides a much smoother installation process for newcomers
+1. Open https://status-im.github.io/nightly/ and verify you’ve installed the latest APK by upgrading over last version.
+1. In total failure, revert to public Release build at https://play.google.com/store/apps/details?id=im.status.ethereum 
+1. Notify #75-status-everyday in slack you’re participating!
+

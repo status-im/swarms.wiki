@@ -17,3 +17,10 @@ Android provides a much smoother installation process for newcomers
 1. In total failure, revert to public Release build at https://play.google.com/store/apps/details?id=im.status.ethereum 
 1. Notify #75-status-everyday in slack you’re participating!
 
+# Leave Feedback
+There are a few ways to leave feedback within the Status application:
+* Shake to send feedback
+* _Other (insert other ideas)_
+
+# View Triaged Feedback
+To see the full list of feedback requires access to _insert site_. However, you can view a prioritised list of the most important features in the core app here (_insert link_)

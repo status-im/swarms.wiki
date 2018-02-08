@@ -1,7 +1,7 @@
 In order to build a great product, everyone in the community should be [dogfooding](https://en.wikipedia.org/wiki/Eating_your_own_dog_food) Status.
 
 # Start Dogfood
-The process to start dogfood is relatively simple
+The process to start dogfood is relatively simple. Once you have started to Dogfood, head to the Slack channel #75-status-everyday in order to find a buddy. If you don't have access to Slack, head into the #status channel within the Status application to get started!
 
 ## iOS
 Being an iPhone user means you are the most difficult to setup, you need to take a step to provide @roman and give a UDID code for him to add you to our app builder. 
@@ -17,10 +17,13 @@ Android provides a much smoother installation process for newcomers
 1. In total failure, revert to public Release build at https://play.google.com/store/apps/details?id=im.status.ethereum 
 1. Notify #75-status-everyday in slack you’re participating!
 
+## Desktop
+1. _Please insert steps_
+
 # Leave Feedback
 There are a few ways to leave feedback within the Status application:
 * Shake to send feedback
-* _Other (insert other ideas)_
+* _Other (insert other forms feedback)_
 
 # View Triaged Feedback
 To see the full list of feedback requires access to _insert site_. However, you can view a prioritised list of the most important features in the core app here (_insert link_)

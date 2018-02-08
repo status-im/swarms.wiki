@@ -1,0 +1,12 @@
+In order to build a great product, everyone in the community should be [dogfooding](https://en.wikipedia.org/wiki/Eating_your_own_dog_food) Status.
+
+# Start Dogfood
+The process to start dogfood is relatively simple
+
+## iOS
+Being an iPhone user means you are the most difficult to setup, you need to take a step to provide @roman and give a UDID code for him to add you to our app builder. 
+1. Find your UDID code - the easiest way is by following these instructions https://betafamily.com/superudid This takes the (phone connecting to itunes) PC step out, but there is also a way to manually find your UDID here  http://whatsmyudid.com
+1. Send this unique identifier to @roman to be added at this thread https://status-im.slack.com/archives/C93KX711U/p1518064472000203
+1. Once added download latest build from https://status-im.github.io/nightly/
+1. In total failure, revert to Release build (testflight) 
+1. Notify #75-status-everyday in slack you’re participating!

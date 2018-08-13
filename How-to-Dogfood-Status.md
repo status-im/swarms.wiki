@@ -18,7 +18,8 @@ Android provides a much smoother installation process for newcomers
 1. Notify #75-status-everyday in slack you’re participating!
 
 ## Desktop
-1. _Please insert steps_
+Status Desktop is still in development and can be downloaded for testing purposes. For an up-to-date FAQ and download instructions check: https://docs.google.com/document/d/14o1vF5wTZu74FlkG39DvNa8Fz2LMfHBrOCjk8p6kbnU/edit#heading=h.io2ot3f4zbq
+
 
 # Leave Feedback
 There are a few ways to leave feedback within the Status application:
